@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aii-tools-lab"
+version = "1.0.0"
+description = "Two-stage tool router, isolated single-tool slot cards, and span-grounding verification for sub-1B local models."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+local-llm = ["llama-cpp-python>=0.3.0", "huggingface_hub>=0.24.0"]
+
+[tool.setuptools]
+packages = ["aii_tools_lab"]
