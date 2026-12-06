@@ -1,0 +1,1049 @@
+{
+  "v3": {
+    "summary": {
+      "single_total": "13/40",
+      "single_pct": 32.5,
+      "retry_total": "14/40",
+      "retry_pct": 35.0,
+      "by_category": {
+        "arithmetic": {
+          "n": 5,
+          "single": "2/5",
+          "retry": "2/5",
+          "retry_pct": 40.0
+        },
+        "bases": {
+          "n": 5,
+          "single": "4/5",
+          "retry": "4/5",
+          "retry_pct": 80.0
+        },
+        "dates": {
+          "n": 5,
+          "single": "1/5",
+          "retry": "1/5",
+          "retry_pct": 20.0
+        },
+        "finance": {
+          "n": 5,
+          "single": "0/5",
+          "retry": "0/5",
+          "retry_pct": 0.0
+        },
+        "precedence": {
+          "n": 5,
+          "single": "2/5",
+          "retry": "2/5",
+          "retry_pct": 40.0
+        },
+        "precision": {
+          "n": 5,
+          "single": "1/5",
+          "retry": "1/5",
+          "retry_pct": 20.0
+        },
+        "rules": {
+          "n": 5,
+          "single": "2/5",
+          "retry": "2/5",
+          "retry_pct": 40.0
+        },
+        "units": {
+          "n": 5,
+          "single": "1/5",
+          "retry": "2/5",
+          "retry_pct": 40.0
+        }
+      },
+      "errors": 24,
+      "mean_attempts": 2.33
+    },
+    "model": "Qwen2.5-0.5B"
+  },
+  "v4": {
+    "v3_items": {
+      "n": 40,
+      "single_total": "13/40",
+      "single_pct": 32.5,
+      "blind_repair_total": "17/40",
+      "blind_repair_pct": 42.5,
+      "by_category": {
+        "arithmetic": {
+          "n": 5,
+          "single": "0/5",
+          "single_pct": 0.0,
+          "final": "0/5",
+          "final_pct": 0.0
+        },
+        "bases": {
+          "n": 5,
+          "single": "5/5",
+          "single_pct": 100.0,
+          "final": "5/5",
+          "final_pct": 100.0
+        },
+        "dates": {
+          "n": 5,
+          "single": "3/5",
+          "single_pct": 60.0,
+          "final": "3/5",
+          "final_pct": 60.0
+        },
+        "finance": {
+          "n": 5,
+          "single": "3/5",
+          "single_pct": 60.0,
+          "final": "3/5",
+          "final_pct": 60.0
+        },
+        "precedence": {
+          "n": 5,
+          "single": "1/5",
+          "single_pct": 20.0,
+          "final": "1/5",
+          "final_pct": 20.0
+        },
+        "precision": {
+          "n": 5,
+          "single": "0/5",
+          "single_pct": 0.0,
+          "final": "1/5",
+          "final_pct": 20.0
+        },
+        "rules": {
+          "n": 5,
+          "single": "1/5",
+          "single_pct": 20.0,
+          "final": "4/5",
+          "final_pct": 80.0
+        },
+        "units": {
+          "n": 5,
+          "single": "0/5",
+          "single_pct": 0.0,
+          "final": "0/5",
+          "final_pct": 0.0
+        }
+      },
+      "final_errors": 9,
+      "mean_attempts": 1.65
+    },
+    "holdout": {
+      "n": 16,
+      "single_total": "8/16",
+      "single_pct": 50.0,
+      "blind_repair_total": "8/16",
+      "blind_repair_pct": 50.0,
+      "by_category": {
+        "arithmetic": {
+          "n": 2,
+          "single": "1/2",
+          "single_pct": 50.0,
+          "final": "1/2",
+          "final_pct": 50.0
+        },
+        "bases": {
+          "n": 2,
+          "single": "2/2",
+          "single_pct": 100.0,
+          "final": "2/2",
+          "final_pct": 100.0
+        },
+        "dates": {
+          "n": 2,
+          "single": "1/2",
+          "single_pct": 50.0,
+          "final": "1/2",
+          "final_pct": 50.0
+        },
+        "finance": {
+          "n": 2,
+          "single": "2/2",
+          "single_pct": 100.0,
+          "final": "2/2",
+          "final_pct": 100.0
+        },
+        "precedence": {
+          "n": 2,
+          "single": "1/2",
+          "single_pct": 50.0,
+          "final": "1/2",
+          "final_pct": 50.0
+        },
+        "precision": {
+          "n": 2,
+          "single": "0/2",
+          "single_pct": 0.0,
+          "final": "0/2",
+          "final_pct": 0.0
+        },
+        "rules": {
+          "n": 2,
+          "single": "1/2",
+          "single_pct": 50.0,
+          "final": "1/2",
+          "final_pct": 50.0
+        },
+        "units": {
+          "n": 2,
+          "single": "0/2",
+          "single_pct": 0.0,
+          "final": "0/2",
+          "final_pct": 0.0
+        }
+      },
+      "final_errors": 5,
+      "mean_attempts": 1.62
+    },
+    "elapsed_sec": 449.2
+  },
+  "v5": {
+    "model": null,
+    "load_sec": 0.58,
+    "elapsed_sec": 524.7,
+    "v3_items": {
+      "n": 40,
+      "single_total": "24/40",
+      "single_pct": 60.0,
+      "blind_repair_total": "26/40",
+      "blind_repair_pct": 65.0,
+      "by_category": {
+        "arithmetic": {
+          "n": 5,
+          "single": "5/5",
+          "single_pct": 100.0,
+          "final": "5/5",
+          "final_pct": 100.0
+        },
+        "bases": {
+          "n": 5,
+          "single": "2/5",
+          "single_pct": 40.0,
+          "final": "2/5",
+          "final_pct": 40.0
+        },
+        "dates": {
+          "n": 5,
+          "single": "1/5",
+          "single_pct": 20.0,
+          "final": "1/5",
+          "final_pct": 20.0
+        },
+        "finance": {
+          "n": 5,
+          "single": "1/5",
+          "single_pct": 20.0,
+          "final": "1/5",
+          "final_pct": 20.0
+        },
+        "precedence": {
+          "n": 5,
+          "single": "5/5",
+          "single_pct": 100.0,
+          "final": "5/5",
+          "final_pct": 100.0
+        },
+        "precision": {
+          "n": 5,
+          "single": "3/5",
+          "single_pct": 60.0,
+          "final": "4/5",
+          "final_pct": 80.0
+        },
+        "rules": {
+          "n": 5,
+          "single": "3/5",
+          "single_pct": 60.0,
+          "final": "4/5",
+          "final_pct": 80.0
+        },
+        "units": {
+          "n": 5,
+          "single": "4/5",
+          "single_pct": 80.0,
+          "final": "4/5",
+          "final_pct": 80.0
+        }
+      },
+      "final_errors": 6,
+      "mean_attempts": 1.4
+    },
+    "holdout": {
+      "n": 16,
+      "single_total": "9/16",
+      "single_pct": 56.2,
+      "blind_repair_total": "10/16",
+      "blind_repair_pct": 62.5,
+      "by_category": {
+        "arithmetic": {
+          "n": 2,
+          "single": "2/2",
+          "single_pct": 100.0,
+          "final": "2/2",
+          "final_pct": 100.0
+        },
+        "bases": {
+          "n": 2,
+          "single": "1/2",
+          "single_pct": 50.0,
+          "final": "1/2",
+          "final_pct": 50.0
+        },
+        "dates": {
+          "n": 2,
+          "single": "1/2",
+          "single_pct": 50.0,
+          "final": "1/2",
+          "final_pct": 50.0
+        },
+        "finance": {
+          "n": 2,
+          "single": "0/2",
+          "single_pct": 0.0,
+          "final": "0/2",
+          "final_pct": 0.0
+        },
+        "precedence": {
+          "n": 2,
+          "single": "2/2",
+          "single_pct": 100.0,
+          "final": "2/2",
+          "final_pct": 100.0
+        },
+        "precision": {
+          "n": 2,
+          "single": "1/2",
+          "single_pct": 50.0,
+          "final": "2/2",
+          "final_pct": 100.0
+        },
+        "rules": {
+          "n": 2,
+          "single": "1/2",
+          "single_pct": 50.0,
+          "final": "1/2",
+          "final_pct": 50.0
+        },
+        "units": {
+          "n": 2,
+          "single": "1/2",
+          "single_pct": 50.0,
+          "final": "1/2",
+          "final_pct": 50.0
+        }
+      },
+      "final_errors": 2,
+      "mean_attempts": 1.31
+    }
+  },
+  "v6": {
+    "model": {
+      "repo": "unsloth/Qwen3.5-0.8B-GGUF",
+      "file": "Qwen3.5-0.8B-Q5_K_M.gguf"
+    },
+    "load_sec": 0.96,
+    "elapsed_sec": 690.2,
+    "v3_items": {
+      "n": 40,
+      "single_total": "33/40",
+      "single_pct": 82.5,
+      "blind_repair_total": "34/40",
+      "blind_repair_pct": 85.0,
+      "by_category": {
+        "arithmetic": {
+          "n": 5,
+          "single": "5/5",
+          "single_pct": 100.0,
+          "final": "5/5",
+          "final_pct": 100.0
+        },
+        "bases": {
+          "n": 5,
+          "single": "4/5",
+          "single_pct": 80.0,
+          "final": "5/5",
+          "final_pct": 100.0
+        },
+        "dates": {
+          "n": 5,
+          "single": "4/5",
+          "single_pct": 80.0,
+          "final": "4/5",
+          "final_pct": 80.0
+        },
+        "finance": {
+          "n": 5,
+          "single": "4/5",
+          "single_pct": 80.0,
+          "final": "4/5",
+          "final_pct": 80.0
+        },
+        "precedence": {
+          "n": 5,
+          "single": "5/5",
+          "single_pct": 100.0,
+          "final": "5/5",
+          "final_pct": 100.0
+        },
+        "precision": {
+          "n": 5,
+          "single": "4/5",
+          "single_pct": 80.0,
+          "final": "4/5",
+          "final_pct": 80.0
+        },
+        "rules": {
+          "n": 5,
+          "single": "5/5",
+          "single_pct": 100.0,
+          "final": "5/5",
+          "final_pct": 100.0
+        },
+        "units": {
+          "n": 5,
+          "single": "2/5",
+          "single_pct": 40.0,
+          "final": "2/5",
+          "final_pct": 40.0
+        }
+      },
+      "final_errors": 0,
+      "mean_attempts": 1.02
+    },
+    "holdout": {
+      "n": 16,
+      "single_total": "14/16",
+      "single_pct": 87.5,
+      "blind_repair_total": "14/16",
+      "blind_repair_pct": 87.5,
+      "by_category": {
+        "arithmetic": {
+          "n": 2,
+          "single": "2/2",
+          "single_pct": 100.0,
+          "final": "2/2",
+          "final_pct": 100.0
+        },
+        "bases": {
+          "n": 2,
+          "single": "2/2",
+          "single_pct": 100.0,
+          "final": "2/2",
+          "final_pct": 100.0
+        },
+        "dates": {
+          "n": 2,
+          "single": "2/2",
+          "single_pct": 100.0,
+          "final": "2/2",
+          "final_pct": 100.0
+        },
+        "finance": {
+          "n": 2,
+          "single": "1/2",
+          "single_pct": 50.0,
+          "final": "1/2",
+          "final_pct": 50.0
+        },
+        "precedence": {
+          "n": 2,
+          "single": "2/2",
+          "single_pct": 100.0,
+          "final": "2/2",
+          "final_pct": 100.0
+        },
+        "precision": {
+          "n": 2,
+          "single": "2/2",
+          "single_pct": 100.0,
+          "final": "2/2",
+          "final_pct": 100.0
+        },
+        "rules": {
+          "n": 2,
+          "single": "2/2",
+          "single_pct": 100.0,
+          "final": "2/2",
+          "final_pct": 100.0
+        },
+        "units": {
+          "n": 2,
+          "single": "1/2",
+          "single_pct": 50.0,
+          "final": "1/2",
+          "final_pct": 50.0
+        }
+      },
+      "final_errors": 0,
+      "mean_attempts": 1.0
+    }
+  },
+  "v7": {
+    "model": {
+      "repo": "unsloth/Qwen3.5-0.8B-GGUF",
+      "file": "Qwen3.5-0.8B-Q5_K_M.gguf"
+    },
+    "load_sec": 1.09,
+    "elapsed_sec": 911.2,
+    "v3_items": {
+      "n": 40,
+      "single_total": "32/40",
+      "single_pct": 80.0,
+      "blind_repair_total": "32/40",
+      "blind_repair_pct": 80.0,
+      "by_category": {
+        "arithmetic": {
+          "n": 5,
+          "single": "4/5",
+          "single_pct": 80.0,
+          "final": "4/5",
+          "final_pct": 80.0
+        },
+        "bases": {
+          "n": 5,
+          "single": "5/5",
+          "single_pct": 100.0,
+          "final": "5/5",
+          "final_pct": 100.0
+        },
+        "dates": {
+          "n": 5,
+          "single": "0/5",
+          "single_pct": 0.0,
+          "final": "0/5",
+          "final_pct": 0.0
+        },
+        "finance": {
+          "n": 5,
+          "single": "5/5",
+          "single_pct": 100.0,
+          "final": "5/5",
+          "final_pct": 100.0
+        },
+        "precedence": {
+          "n": 5,
+          "single": "4/5",
+          "single_pct": 80.0,
+          "final": "4/5",
+          "final_pct": 80.0
+        },
+        "precision": {
+          "n": 5,
+          "single": "4/5",
+          "single_pct": 80.0,
+          "final": "4/5",
+          "final_pct": 80.0
+        },
+        "rules": {
+          "n": 5,
+          "single": "5/5",
+          "single_pct": 100.0,
+          "final": "5/5",
+          "final_pct": 100.0
+        },
+        "units": {
+          "n": 5,
+          "single": "5/5",
+          "single_pct": 100.0,
+          "final": "5/5",
+          "final_pct": 100.0
+        }
+      },
+      "final_errors": 1,
+      "mean_attempts": 1.05
+    },
+    "holdout": {
+      "n": 24,
+      "single_total": "17/24",
+      "single_pct": 70.8,
+      "blind_repair_total": "17/24",
+      "blind_repair_pct": 70.8,
+      "by_category": {
+        "arithmetic": {
+          "n": 3,
+          "single": "2/3",
+          "single_pct": 66.7,
+          "final": "2/3",
+          "final_pct": 66.7
+        },
+        "bases": {
+          "n": 3,
+          "single": "3/3",
+          "single_pct": 100.0,
+          "final": "3/3",
+          "final_pct": 100.0
+        },
+        "dates": {
+          "n": 3,
+          "single": "0/3",
+          "single_pct": 0.0,
+          "final": "0/3",
+          "final_pct": 0.0
+        },
+        "finance": {
+          "n": 3,
+          "single": "3/3",
+          "single_pct": 100.0,
+          "final": "3/3",
+          "final_pct": 100.0
+        },
+        "precedence": {
+          "n": 3,
+          "single": "1/3",
+          "single_pct": 33.3,
+          "final": "1/3",
+          "final_pct": 33.3
+        },
+        "precision": {
+          "n": 3,
+          "single": "2/3",
+          "single_pct": 66.7,
+          "final": "2/3",
+          "final_pct": 66.7
+        },
+        "rules": {
+          "n": 3,
+          "single": "3/3",
+          "single_pct": 100.0,
+          "final": "3/3",
+          "final_pct": 100.0
+        },
+        "units": {
+          "n": 3,
+          "single": "3/3",
+          "single_pct": 100.0,
+          "final": "3/3",
+          "final_pct": 100.0
+        }
+      },
+      "final_errors": 1,
+      "mean_attempts": 1.12
+    }
+  },
+  "v8": {
+    "model": {
+      "repo": "unsloth/Qwen3.5-0.8B-GGUF",
+      "file": "Qwen3.5-0.8B-Q5_K_M.gguf"
+    },
+    "load_sec": 0.97,
+    "elapsed_sec": 959.3,
+    "v3_items": {
+      "n": 40,
+      "single_total": "39/40",
+      "single_pct": 97.5,
+      "blind_repair_total": "39/40",
+      "blind_repair_pct": 97.5,
+      "by_category": {
+        "arithmetic": {
+          "n": 5,
+          "single": "5/5",
+          "single_pct": 100.0,
+          "final": "5/5",
+          "final_pct": 100.0
+        },
+        "bases": {
+          "n": 5,
+          "single": "5/5",
+          "single_pct": 100.0,
+          "final": "5/5",
+          "final_pct": 100.0
+        },
+        "dates": {
+          "n": 5,
+          "single": "5/5",
+          "single_pct": 100.0,
+          "final": "5/5",
+          "final_pct": 100.0
+        },
+        "finance": {
+          "n": 5,
+          "single": "5/5",
+          "single_pct": 100.0,
+          "final": "5/5",
+          "final_pct": 100.0
+        },
+        "precedence": {
+          "n": 5,
+          "single": "5/5",
+          "single_pct": 100.0,
+          "final": "5/5",
+          "final_pct": 100.0
+        },
+        "precision": {
+          "n": 5,
+          "single": "4/5",
+          "single_pct": 80.0,
+          "final": "4/5",
+          "final_pct": 80.0
+        },
+        "rules": {
+          "n": 5,
+          "single": "5/5",
+          "single_pct": 100.0,
+          "final": "5/5",
+          "final_pct": 100.0
+        },
+        "units": {
+          "n": 5,
+          "single": "5/5",
+          "single_pct": 100.0,
+          "final": "5/5",
+          "final_pct": 100.0
+        }
+      },
+      "final_errors": 1,
+      "mean_attempts": 1.05
+    },
+    "holdout": {
+      "n": 24,
+      "single_total": "22/24",
+      "single_pct": 91.7,
+      "blind_repair_total": "22/24",
+      "blind_repair_pct": 91.7,
+      "by_category": {
+        "arithmetic": {
+          "n": 3,
+          "single": "3/3",
+          "single_pct": 100.0,
+          "final": "3/3",
+          "final_pct": 100.0
+        },
+        "bases": {
+          "n": 3,
+          "single": "3/3",
+          "single_pct": 100.0,
+          "final": "3/3",
+          "final_pct": 100.0
+        },
+        "dates": {
+          "n": 3,
+          "single": "3/3",
+          "single_pct": 100.0,
+          "final": "3/3",
+          "final_pct": 100.0
+        },
+        "finance": {
+          "n": 3,
+          "single": "3/3",
+          "single_pct": 100.0,
+          "final": "3/3",
+          "final_pct": 100.0
+        },
+        "precedence": {
+          "n": 3,
+          "single": "3/3",
+          "single_pct": 100.0,
+          "final": "3/3",
+          "final_pct": 100.0
+        },
+        "precision": {
+          "n": 3,
+          "single": "2/3",
+          "single_pct": 66.7,
+          "final": "2/3",
+          "final_pct": 66.7
+        },
+        "rules": {
+          "n": 3,
+          "single": "3/3",
+          "single_pct": 100.0,
+          "final": "3/3",
+          "final_pct": 100.0
+        },
+        "units": {
+          "n": 3,
+          "single": "2/3",
+          "single_pct": 66.7,
+          "final": "2/3",
+          "final_pct": 66.7
+        }
+      },
+      "final_errors": 1,
+      "mean_attempts": 1.08
+    }
+  },
+  "v9": {
+    "model": {
+      "repo": "unsloth/Qwen3.5-0.8B-GGUF",
+      "file": "Qwen3.5-0.8B-Q5_K_M.gguf"
+    },
+    "load_sec": 0.95,
+    "elapsed_sec": 849.8,
+    "v3_items": {
+      "n": 40,
+      "single_total": "40/40",
+      "single_pct": 100.0,
+      "blind_repair_total": "40/40",
+      "blind_repair_pct": 100.0,
+      "by_category": {
+        "arithmetic": {
+          "n": 5,
+          "single": "5/5",
+          "single_pct": 100.0,
+          "final": "5/5",
+          "final_pct": 100.0
+        },
+        "bases": {
+          "n": 5,
+          "single": "5/5",
+          "single_pct": 100.0,
+          "final": "5/5",
+          "final_pct": 100.0
+        },
+        "dates": {
+          "n": 5,
+          "single": "5/5",
+          "single_pct": 100.0,
+          "final": "5/5",
+          "final_pct": 100.0
+        },
+        "finance": {
+          "n": 5,
+          "single": "5/5",
+          "single_pct": 100.0,
+          "final": "5/5",
+          "final_pct": 100.0
+        },
+        "precedence": {
+          "n": 5,
+          "single": "5/5",
+          "single_pct": 100.0,
+          "final": "5/5",
+          "final_pct": 100.0
+        },
+        "precision": {
+          "n": 5,
+          "single": "5/5",
+          "single_pct": 100.0,
+          "final": "5/5",
+          "final_pct": 100.0
+        },
+        "rules": {
+          "n": 5,
+          "single": "5/5",
+          "single_pct": 100.0,
+          "final": "5/5",
+          "final_pct": 100.0
+        },
+        "units": {
+          "n": 5,
+          "single": "5/5",
+          "single_pct": 100.0,
+          "final": "5/5",
+          "final_pct": 100.0
+        }
+      },
+      "final_errors": 0,
+      "mean_attempts": 1.0
+    },
+    "holdout": {
+      "n": 24,
+      "single_total": "23/24",
+      "single_pct": 95.8,
+      "blind_repair_total": "23/24",
+      "blind_repair_pct": 95.8,
+      "by_category": {
+        "arithmetic": {
+          "n": 3,
+          "single": "3/3",
+          "single_pct": 100.0,
+          "final": "3/3",
+          "final_pct": 100.0
+        },
+        "bases": {
+          "n": 3,
+          "single": "3/3",
+          "single_pct": 100.0,
+          "final": "3/3",
+          "final_pct": 100.0
+        },
+        "dates": {
+          "n": 3,
+          "single": "3/3",
+          "single_pct": 100.0,
+          "final": "3/3",
+          "final_pct": 100.0
+        },
+        "finance": {
+          "n": 3,
+          "single": "3/3",
+          "single_pct": 100.0,
+          "final": "3/3",
+          "final_pct": 100.0
+        },
+        "precedence": {
+          "n": 3,
+          "single": "3/3",
+          "single_pct": 100.0,
+          "final": "3/3",
+          "final_pct": 100.0
+        },
+        "precision": {
+          "n": 3,
+          "single": "3/3",
+          "single_pct": 100.0,
+          "final": "3/3",
+          "final_pct": 100.0
+        },
+        "rules": {
+          "n": 3,
+          "single": "3/3",
+          "single_pct": 100.0,
+          "final": "3/3",
+          "final_pct": 100.0
+        },
+        "units": {
+          "n": 3,
+          "single": "2/3",
+          "single_pct": 66.7,
+          "final": "2/3",
+          "final_pct": 66.7
+        }
+      },
+      "final_errors": 1,
+      "mean_attempts": 1.08
+    }
+  },
+  "v10": {
+    "model": {
+      "repo": "unsloth/Qwen3.5-0.8B-GGUF",
+      "file": "Qwen3.5-0.8B-Q5_K_M.gguf"
+    },
+    "load_sec": 0.89,
+    "elapsed_sec": 738.6,
+    "v3_items": {
+      "n": 40,
+      "single_total": "40/40",
+      "single_pct": 100.0,
+      "blind_repair_total": "40/40",
+      "blind_repair_pct": 100.0,
+      "by_category": {
+        "arithmetic": {
+          "n": 5,
+          "single": "5/5",
+          "single_pct": 100.0,
+          "final": "5/5",
+          "final_pct": 100.0
+        },
+        "bases": {
+          "n": 5,
+          "single": "5/5",
+          "single_pct": 100.0,
+          "final": "5/5",
+          "final_pct": 100.0
+        },
+        "dates": {
+          "n": 5,
+          "single": "5/5",
+          "single_pct": 100.0,
+          "final": "5/5",
+          "final_pct": 100.0
+        },
+        "finance": {
+          "n": 5,
+          "single": "5/5",
+          "single_pct": 100.0,
+          "final": "5/5",
+          "final_pct": 100.0
+        },
+        "precedence": {
+          "n": 5,
+          "single": "5/5",
+          "single_pct": 100.0,
+          "final": "5/5",
+          "final_pct": 100.0
+        },
+        "precision": {
+          "n": 5,
+          "single": "5/5",
+          "single_pct": 100.0,
+          "final": "5/5",
+          "final_pct": 100.0
+        },
+        "rules": {
+          "n": 5,
+          "single": "5/5",
+          "single_pct": 100.0,
+          "final": "5/5",
+          "final_pct": 100.0
+        },
+        "units": {
+          "n": 5,
+          "single": "5/5",
+          "single_pct": 100.0,
+          "final": "5/5",
+          "final_pct": 100.0
+        }
+      },
+      "final_errors": 0,
+      "mean_attempts": 1.0
+    },
+    "holdout": {
+      "n": 24,
+      "single_total": "23/24",
+      "single_pct": 95.8,
+      "blind_repair_total": "24/24",
+      "blind_repair_pct": 100.0,
+      "by_category": {
+        "arithmetic": {
+          "n": 3,
+          "single": "3/3",
+          "single_pct": 100.0,
+          "final": "3/3",
+          "final_pct": 100.0
+        },
+        "bases": {
+          "n": 3,
+          "single": "3/3",
+          "single_pct": 100.0,
+          "final": "3/3",
+          "final_pct": 100.0
+        },
+        "dates": {
+          "n": 3,
+          "single": "3/3",
+          "single_pct": 100.0,
+          "final": "3/3",
+          "final_pct": 100.0
+        },
+        "finance": {
+          "n": 3,
+          "single": "3/3",
+          "single_pct": 100.0,
+          "final": "3/3",
+          "final_pct": 100.0
+        },
+        "precedence": {
+          "n": 3,
+          "single": "3/3",
+          "single_pct": 100.0,
+          "final": "3/3",
+          "final_pct": 100.0
+        },
+        "precision": {
+          "n": 3,
+          "single": "3/3",
+          "single_pct": 100.0,
+          "final": "3/3",
+          "final_pct": 100.0
+        },
+        "rules": {
+          "n": 3,
+          "single": "3/3",
+          "single_pct": 100.0,
+          "final": "3/3",
+          "final_pct": 100.0
+        },
+        "units": {
+          "n": 3,
+          "single": "2/3",
+          "single_pct": 66.7,
+          "final": "3/3",
+          "final_pct": 100.0
+        }
+      },
+      "final_errors": 0,
+      "mean_attempts": 1.08
+    }
+  }
+}
